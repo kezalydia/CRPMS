@@ -1,0 +1,259 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\LYDIA KEZA\Documents\Codex\2026-05-18\files-mentioned-by-the-user-3\frontend-project\.npmrc
+5 silly config load:file:C:\Users\LYDIA KEZA\.npmrc
+6 silly config load:file:C:\Users\LYDIA KEZA\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" "..\\.npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\LYDIA KEZA\Documents\Codex\2026-05-18\files-mentioned-by-the-user-3\.npm-cache\_logs\2026-05-18T08_32_23_117Z-
+10 verbose logfile C:\Users\LYDIA KEZA\Documents\Codex\2026-05-18\files-mentioned-by-the-user-3\.npm-cache\_logs\2026-05-18T08_32_23_117Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @vitejs/plugin-react@^4.3.1
+15 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-react 1054ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react set size:undefined disposed:false
+18 silly fetch manifest vite@^5.3.4
+19 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/npm 3352ms
+21 http fetch GET 200 https://registry.npmjs.org/vite 30713ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/vite set size:undefined disposed:false
+23 silly fetch manifest @types/node@^18.0.0 || >=20.0.0
+24 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 11660ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+27 silly fetch manifest less@*
+28 silly packumentCache full:https://registry.npmjs.org/less cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/less 773ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/less set size:undefined disposed:false
+31 silly fetch manifest lightningcss@^1.21.0
+32 silly packumentCache full:https://registry.npmjs.org/lightningcss cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/lightningcss 320ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/lightningcss set size:undefined disposed:false
+35 silly fetch manifest sass@*
+36 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/sass 1232ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/sass set size:undefined disposed:false
+39 silly fetch manifest sass-embedded@*
+40 silly packumentCache full:https://registry.npmjs.org/sass-embedded cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/sass-embedded 554ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/sass-embedded set size:undefined disposed:false
+43 silly fetch manifest stylus@*
+44 silly packumentCache full:https://registry.npmjs.org/stylus cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/stylus 620ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/stylus set size:undefined disposed:false
+47 silly fetch manifest sugarss@*
+48 silly packumentCache full:https://registry.npmjs.org/sugarss cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/sugarss 187ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/sugarss set size:undefined disposed:false
+51 silly fetch manifest postcss@^8.4.40
+52 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/postcss 847ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/postcss set size:undefined disposed:false
+55 silly fetch manifest terser@^5.4.0
+56 silly packumentCache full:https://registry.npmjs.org/terser cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/terser 1155ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/terser set size:undefined disposed:false
+59 silly fetch manifest axios@^1.7.2
+60 silly packumentCache full:https://registry.npmjs.org/axios cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/axios 679ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/axios set size:undefined disposed:false
+63 silly fetch manifest lucide-react@^0.468.0
+64 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/lucide-react 1764ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:undefined disposed:false
+67 silly fetch manifest react@^18.3.1
+68 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/react 4617ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+71 silly fetch manifest react-dom@^18.3.1
+72 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/react-dom 5400ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+75 silly fetch manifest react-router-dom@^6.25.1
+76 silly packumentCache full:https://registry.npmjs.org/react-router-dom cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/react-router-dom 1645ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/react-router-dom set size:undefined disposed:false
+79 silly fetch manifest tailwindcss@^3.4.7
+80 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/tailwindcss 11981ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:undefined disposed:false
+83 silly fetch manifest autoprefixer@^10.4.19
+84 silly packumentCache full:https://registry.npmjs.org/autoprefixer cache-miss
+85 http fetch GET 200 https://registry.npmjs.org/autoprefixer 1150ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/autoprefixer set size:undefined disposed:false
+87 silly placeDep ROOT @vitejs/plugin-react@4.7.0 OK for: crpms-frontend-project@1.0.0 want: ^4.3.1
+88 silly placeDep ROOT vite@5.4.21 OK for: @vitejs/plugin-react@4.7.0 want: ^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
+89 silly placeDep ROOT autoprefixer@10.5.0 OK for: crpms-frontend-project@1.0.0 want: ^10.4.19
+90 silly placeDep ROOT postcss@8.5.14 OK for: autoprefixer@10.5.0 want: ^8.1.0
+91 silly placeDep ROOT axios@1.16.1 OK for: crpms-frontend-project@1.0.0 want: ^1.7.2
+92 silly placeDep ROOT lucide-react@0.468.0 OK for: crpms-frontend-project@1.0.0 want: ^0.468.0
+93 silly placeDep ROOT react@18.3.1 OK for: lucide-react@0.468.0 want: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0-rc
+94 silly placeDep ROOT react-dom@18.3.1 OK for: crpms-frontend-project@1.0.0 want: ^18.3.1
+95 silly placeDep ROOT react-router-dom@6.30.3 OK for: crpms-frontend-project@1.0.0 want: ^6.25.1
+96 silly placeDep ROOT tailwindcss@3.4.19 OK for: crpms-frontend-project@1.0.0 want: ^3.4.7
+97 silly fetch manifest @babel/core@^7.28.0
+98 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore cache-miss
+99 silly fetch manifest react-refresh@^0.17.0
+100 silly packumentCache full:https://registry.npmjs.org/react-refresh cache-miss
+101 silly fetch manifest @types/babel__core@^7.20.5
+102 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel__core cache-miss
+103 http fetch GET 200 https://registry.npmjs.org/@babel%2fcore 2841ms (cache miss)
+104 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore set size:undefined disposed:false
+105 silly fetch manifest @rolldown/pluginutils@1.0.0-beta.27
+106 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fpluginutils cache-miss
+107 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fpluginutils 4309ms (cache miss)
+108 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fpluginutils set size:undefined disposed:false
+109 silly fetch manifest @babel/plugin-transform-react-jsx-self@^7.27.1
+110 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-self cache-miss
+111 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-self 1684ms (cache miss)
+112 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-self set size:undefined disposed:false
+113 silly fetch manifest @babel/plugin-transform-react-jsx-source@^7.27.1
+114 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-source cache-miss
+115 http fetch GET 200 https://registry.npmjs.org/@types%2fbabel__core 9272ms (cache miss)
+116 silly packumentCache full:https://registry.npmjs.org/@types%2fbabel__core set size:undefined disposed:false
+117 silly fetch manifest rollup@^4.20.0
+118 silly packumentCache full:https://registry.npmjs.org/rollup cache-miss
+119 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-source 1344ms (cache miss)
+120 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-react-jsx-source set size:undefined disposed:false
+121 silly fetch manifest esbuild@^0.21.3
+122 silly packumentCache full:https://registry.npmjs.org/esbuild cache-miss
+123 http fetch GET 200 https://registry.npmjs.org/react-refresh 12800ms (cache miss)
+124 silly packumentCache full:https://registry.npmjs.org/react-refresh set size:undefined disposed:false
+125 silly fetch manifest postcss@^8.4.43
+126 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+127 http cache https://registry.npmjs.org/postcss 31ms (cache hit)
+128 silly packumentCache full:https://registry.npmjs.org/postcss set size:720302 disposed:false
+129 silly fetch manifest fsevents@~2.3.3
+130 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+131 http cache https://registry.npmjs.org/fsevents 13ms (cache hit)
+132 silly packumentCache full:https://registry.npmjs.org/fsevents set size:182472 disposed:false
+133 silly fetch manifest browserslist@^4.28.2
+134 silly packumentCache full:https://registry.npmjs.org/browserslist cache-miss
+135 http fetch GET 200 https://registry.npmjs.org/browserslist 2660ms (cache miss)
+136 silly packumentCache full:https://registry.npmjs.org/browserslist set size:undefined disposed:false
+137 silly fetch manifest caniuse-lite@^1.0.30001787
+138 silly packumentCache full:https://registry.npmjs.org/caniuse-lite cache-miss
+139 http fetch GET 200 https://registry.npmjs.org/esbuild 5755ms (cache miss)
+140 silly packumentCache full:https://registry.npmjs.org/esbuild set size:undefined disposed:false
+141 silly fetch manifest fraction.js@^5.3.4
+142 silly packumentCache full:https://registry.npmjs.org/fraction.js cache-miss
+143 http fetch GET 200 https://registry.npmjs.org/rollup 6880ms (cache miss)
+144 silly packumentCache full:https://registry.npmjs.org/rollup set size:undefined disposed:false
+145 silly fetch manifest picocolors@^1.1.1
+146 silly packumentCache full:https://registry.npmjs.org/picocolors cache-miss
+147 http fetch GET 200 https://registry.npmjs.org/fraction.js 1481ms (cache miss)
+148 silly packumentCache full:https://registry.npmjs.org/fraction.js set size:undefined disposed:false
+149 silly fetch manifest postcss-value-parser@^4.2.0
+150 silly packumentCache full:https://registry.npmjs.org/postcss-value-parser cache-miss
+151 http fetch GET 200 https://registry.npmjs.org/picocolors 1338ms (cache miss)
+152 silly packumentCache full:https://registry.npmjs.org/picocolors set size:undefined disposed:false
+153 silly fetch manifest nanoid@^3.3.11
+154 silly packumentCache full:https://registry.npmjs.org/nanoid cache-miss
+155 http fetch GET 200 https://registry.npmjs.org/postcss-value-parser 4241ms (cache miss)
+156 silly packumentCache full:https://registry.npmjs.org/postcss-value-parser set size:undefined disposed:false
+157 silly fetch manifest source-map-js@^1.2.1
+158 silly packumentCache full:https://registry.npmjs.org/source-map-js cache-miss
+159 http fetch GET 200 https://registry.npmjs.org/source-map-js 815ms (cache miss)
+160 silly packumentCache full:https://registry.npmjs.org/source-map-js set size:undefined disposed:false
+161 silly fetch manifest follow-redirects@^1.16.0
+162 silly packumentCache full:https://registry.npmjs.org/follow-redirects cache-miss
+163 http fetch GET 200 https://registry.npmjs.org/nanoid 4851ms (cache miss)
+164 silly packumentCache full:https://registry.npmjs.org/nanoid set size:undefined disposed:false
+165 silly fetch manifest form-data@^4.0.5
+166 silly packumentCache full:https://registry.npmjs.org/form-data cache-miss
+167 http fetch GET 200 https://registry.npmjs.org/form-data 886ms (cache miss)
+168 silly packumentCache full:https://registry.npmjs.org/form-data set size:undefined disposed:false
+169 silly fetch manifest https-proxy-agent@^5.0.1
+170 silly packumentCache full:https://registry.npmjs.org/https-proxy-agent cache-miss
+171 http fetch GET 200 https://registry.npmjs.org/follow-redirects 982ms (cache miss)
+172 silly packumentCache full:https://registry.npmjs.org/follow-redirects set size:undefined disposed:false
+173 silly fetch manifest proxy-from-env@^2.1.0
+174 silly packumentCache full:https://registry.npmjs.org/proxy-from-env cache-miss
+175 http fetch GET 200 https://registry.npmjs.org/proxy-from-env 844ms (cache miss)
+176 silly packumentCache full:https://registry.npmjs.org/proxy-from-env set size:undefined disposed:false
+177 silly fetch manifest loose-envify@^1.1.0
+178 silly packumentCache full:https://registry.npmjs.org/loose-envify cache-miss
+179 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent 935ms (cache miss)
+180 silly packumentCache full:https://registry.npmjs.org/https-proxy-agent set size:undefined disposed:false
+181 silly fetch manifest scheduler@^0.23.2
+182 silly packumentCache full:https://registry.npmjs.org/scheduler cache-miss
+183 http fetch GET 200 https://registry.npmjs.org/caniuse-lite 8834ms (cache miss)
+184 silly packumentCache full:https://registry.npmjs.org/caniuse-lite set size:undefined disposed:false
+185 silly fetch manifest loose-envify@^1.1.0
+186 silly packumentCache full:https://registry.npmjs.org/loose-envify cache-miss
+187 http fetch GET 200 https://registry.npmjs.org/loose-envify 369ms (cache miss)
+188 silly packumentCache full:https://registry.npmjs.org/loose-envify set size:undefined disposed:false
+189 silly fetch manifest react-router@6.30.3
+190 silly packumentCache full:https://registry.npmjs.org/react-router cache-miss
+191 http fetch GET 200 https://registry.npmjs.org/loose-envify 358ms (cache miss)
+192 silly packumentCache full:https://registry.npmjs.org/loose-envify set size:undefined disposed:false
+193 silly fetch manifest @remix-run/router@1.23.2
+194 silly packumentCache full:https://registry.npmjs.org/@remix-run%2frouter cache-miss
+195 http fetch GET 200 https://registry.npmjs.org/@remix-run%2frouter 1976ms (cache miss)
+196 silly packumentCache full:https://registry.npmjs.org/@remix-run%2frouter set size:undefined disposed:false
+197 silly fetch manifest arg@^5.0.2
+198 silly packumentCache full:https://registry.npmjs.org/arg cache-miss
+199 http fetch GET 200 https://registry.npmjs.org/arg 1276ms (cache miss)
+200 silly packumentCache full:https://registry.npmjs.org/arg set size:undefined disposed:false
+201 silly fetch manifest dlv@^1.1.3
+202 silly packumentCache full:https://registry.npmjs.org/dlv cache-miss
+203 http fetch GET 200 https://registry.npmjs.org/dlv 694ms (cache miss)
+204 silly packumentCache full:https://registry.npmjs.org/dlv set size:undefined disposed:false
+205 silly fetch manifest jiti@^1.21.7
+206 silly packumentCache full:https://registry.npmjs.org/jiti cache-miss
+207 http fetch GET 200 https://registry.npmjs.org/jiti 1333ms (cache miss)
+208 silly packumentCache full:https://registry.npmjs.org/jiti set size:undefined disposed:false
+209 silly fetch manifest is-glob@^4.0.3
+210 silly packumentCache full:https://registry.npmjs.org/is-glob cache-miss
+211 http cache https://registry.npmjs.org/is-glob 59ms (cache hit)
+212 silly packumentCache full:https://registry.npmjs.org/is-glob set size:40530 disposed:false
+213 silly fetch manifest resolve@^1.22.8
+214 silly packumentCache full:https://registry.npmjs.org/resolve cache-miss
+215 http fetch GET 200 https://registry.npmjs.org/resolve 711ms (cache miss)
+216 silly packumentCache full:https://registry.npmjs.org/resolve set size:undefined disposed:false
+217 silly fetch manifest sucrase@^3.35.0
+218 silly packumentCache full:https://registry.npmjs.org/sucrase cache-miss
+219 http fetch GET 200 https://registry.npmjs.org/react-router 6413ms (cache miss)
+220 silly packumentCache full:https://registry.npmjs.org/react-router set size:undefined disposed:false
+221 silly fetch manifest chokidar@^3.6.0
+222 silly packumentCache full:https://registry.npmjs.org/chokidar cache-miss
+223 http cache https://registry.npmjs.org/chokidar 13ms (cache hit)
+224 silly packumentCache full:https://registry.npmjs.org/chokidar set size:255902 disposed:false
+225 silly fetch manifest fast-glob@^3.3.2
+226 silly packumentCache full:https://registry.npmjs.org/fast-glob cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/fast-glob 624ms (cache miss)
+228 silly packumentCache full:https://registry.npmjs.org/fast-glob set size:undefined disposed:false
+229 silly fetch manifest lilconfig@^3.1.3
+230 silly packumentCache full:https://registry.npmjs.org/lilconfig cache-miss
+231 http fetch GET 200 https://registry.npmjs.org/sucrase 968ms (cache miss)
+232 silly packumentCache full:https://registry.npmjs.org/sucrase set size:undefined disposed:false
+233 silly fetch manifest didyoumean@^1.2.2
+234 silly packumentCache full:https://registry.npmjs.org/didyoumean cache-miss
+235 http fetch GET 200 https://registry.npmjs.org/didyoumean 993ms (cache miss)
+236 silly packumentCache full:https://registry.npmjs.org/didyoumean set size:undefined disposed:false
+237 silly fetch manifest micromatch@^4.0.8
+238 silly packumentCache full:https://registry.npmjs.org/micromatch cache-miss
+239 http fetch GET 200 https://registry.npmjs.org/lilconfig 1213ms (cache miss)
+240 silly packumentCache full:https://registry.npmjs.org/lilconfig set size:undefined disposed:false
+241 silly fetch manifest postcss-js@^4.0.1
+242 silly packumentCache full:https://registry.npmjs.org/postcss-js cache-miss
+243 http fetch GET 200 https://registry.npmjs.org/postcss-js 574ms (cache miss)
+244 silly packumentCache full:https://registry.npmjs.org/postcss-js set size:undefined disposed:false
+245 silly fetch manifest glob-parent@^6.0.2
+246 silly packumentCache full:https://registry.npmjs.org/glob-parent cache-miss
+247 http fetch GET 200 https://registry.npmjs.org/micromatch 621ms (cache miss)
+248 silly packumentCache full:https://registry.npmjs.org/micromatch set size:undefined disposed:false
+249 silly fetch manifest object-hash@^3.0.0
+250 silly packumentCache full:https://registry.npmjs.org/object-hash cache-miss
+251 http cache https://registry.npmjs.org/glob-parent 63ms (cache hit)
+252 silly packumentCache full:https://registry.npmjs.org/glob-parent set size:42445 disposed:false
+253 silly fetch manifest normalize-path@^3.0.0
+254 silly packumentCache full:https://registry.npmjs.org/normalize-path cache-miss
+255 http cache https://registry.npmjs.org/normalize-path 8ms (cache hit)
+256 silly packumentCache full:https://registry.npmjs.org/normalize-path set size:28713 disposed:false
+257 silly fetch manifest postcss-import@^15.1.0
+258 silly packumentCache full:https://registry.npmjs.org/postcss-import cache-miss

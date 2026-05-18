@@ -1,0 +1,343 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\LYDIA KEZA\Documents\Codex\2026-05-18\files-mentioned-by-the-user-3\backend-project\.npmrc
+5 silly config load:file:C:\Users\LYDIA KEZA\.npmrc
+6 silly config load:file:C:\Users\LYDIA KEZA\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" "..\\.npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\LYDIA KEZA\Documents\Codex\2026-05-18\files-mentioned-by-the-user-3\.npm-cache\_logs\2026-05-18T09_03_24_302Z-
+10 verbose logfile C:\Users\LYDIA KEZA\Documents\Codex\2026-05-18\files-mentioned-by-the-user-3\.npm-cache\_logs\2026-05-18T09_03_24_302Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest mysql2@^3.11.0
+15 silly packumentCache full:https://registry.npmjs.org/mysql2 cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/mysql2 5466ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/mysql2 set size:undefined disposed:false
+18 silly fetch manifest @types/node@>= 8
+19 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 372ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11008407 disposed:false
+22 silly placeDep ROOT mysql2@3.22.3 OK for: crpms-backend-project@1.0.0 want: ^3.11.0
+23 silly placeDep ROOT @types/node@25.8.0 OK for: mysql2@3.22.3 want: >= 8
+24 silly fetch manifest aws-ssl-profiles@^1.1.2
+25 silly packumentCache full:https://registry.npmjs.org/aws-ssl-profiles cache-miss
+26 silly fetch manifest denque@^2.1.0
+27 silly packumentCache full:https://registry.npmjs.org/denque cache-miss
+28 silly fetch manifest generate-function@^2.3.1
+29 silly packumentCache full:https://registry.npmjs.org/generate-function cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/aws-ssl-profiles 334ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/aws-ssl-profiles set size:undefined disposed:false
+32 silly fetch manifest iconv-lite@^0.7.2
+33 silly packumentCache full:https://registry.npmjs.org/iconv-lite cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/iconv-lite 364ms (cache revalidated)
+35 silly packumentCache full:https://registry.npmjs.org/iconv-lite set size:120557 disposed:false
+36 silly fetch manifest long@^5.3.2
+37 silly packumentCache full:https://registry.npmjs.org/long cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/long 751ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/long set size:undefined disposed:false
+40 silly fetch manifest lru.min@^1.1.4
+41 silly packumentCache full:https://registry.npmjs.org/lru.min cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/generate-function 1608ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/generate-function set size:undefined disposed:false
+44 silly fetch manifest named-placeholders@^1.1.6
+45 silly packumentCache full:https://registry.npmjs.org/named-placeholders cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/denque 1615ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/denque set size:undefined disposed:false
+48 silly fetch manifest sql-escaper@^1.3.3
+49 silly packumentCache full:https://registry.npmjs.org/sql-escaper cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/lru.min 632ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/lru.min set size:undefined disposed:false
+52 silly fetch manifest undici-types@>=7.24.0 <7.24.7
+53 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/named-placeholders 583ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/named-placeholders set size:undefined disposed:false
+56 http fetch GET 200 https://registry.npmjs.org/sql-escaper 580ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/sql-escaper set size:undefined disposed:false
+58 http fetch GET 200 https://registry.npmjs.org/undici-types 1299ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+60 silly placeDep ROOT undici-types@7.24.6 OK for: @types/node@25.8.0 want: >=7.24.0 <7.24.7
+61 silly placeDep ROOT aws-ssl-profiles@1.1.2 OK for: mysql2@3.22.3 want: ^1.1.2
+62 silly placeDep ROOT denque@2.1.0 OK for: mysql2@3.22.3 want: ^2.1.0
+63 silly placeDep ROOT generate-function@2.3.1 OK for: mysql2@3.22.3 want: ^2.3.1
+64 silly placeDep node_modules/mysql2 iconv-lite@0.7.2 OK for: mysql2@3.22.3 want: ^0.7.2
+65 silly placeDep ROOT long@5.3.2 OK for: mysql2@3.22.3 want: ^5.3.2
+66 silly placeDep ROOT lru.min@1.1.4 OK for: mysql2@3.22.3 want: ^1.1.4
+67 silly placeDep ROOT named-placeholders@1.1.6 OK for: mysql2@3.22.3 want: ^1.1.6
+68 silly placeDep ROOT sql-escaper@1.3.3 OK for: mysql2@3.22.3 want: ^1.3.3
+69 silly fetch manifest is-property@^1.0.2
+70 silly packumentCache full:https://registry.npmjs.org/is-property cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/is-property 581ms (cache miss)
+72 silly packumentCache full:https://registry.npmjs.org/is-property set size:undefined disposed:false
+73 silly placeDep ROOT is-property@1.0.2 OK for: generate-function@2.3.1 want: ^1.0.2
+74 silly reify mark retired [
+74 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@mongodb-js\\saslprep'
+74 silly reify ]
+75 silly reify mark retired [
+75 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@types\\webidl-conversions'
+75 silly reify ]
+76 silly reify mark retired [
+76 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@types\\whatwg-url'
+76 silly reify ]
+77 silly reify mark retired [
+77 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\bson'
+77 silly reify ]
+78 silly reify mark retired [
+78 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\kareem'
+78 silly reify ]
+79 silly reify mark retired [
+79 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\memory-pager'
+79 silly reify ]
+80 silly reify mark retired [
+80 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mongodb'
+80 silly reify ]
+81 silly reify mark retired [
+81 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mongodb-connection-string-url'
+81 silly reify ]
+82 silly reify mark retired [
+82 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mongoose'
+82 silly reify ]
+83 silly reify mark retired [
+83 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mpath'
+83 silly reify ]
+84 silly reify mark retired [
+84 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mquery'
+84 silly reify ]
+85 silly reify mark retired [
+85 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\punycode'
+85 silly reify ]
+86 silly reify mark retired [
+86 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\sift'
+86 silly reify ]
+87 silly reify mark retired [
+87 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\sparse-bitfield'
+87 silly reify ]
+88 silly reify mark retired [
+88 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\tr46'
+88 silly reify ]
+89 silly reify mark retired [
+89 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\webidl-conversions'
+89 silly reify ]
+90 silly reify mark retired [
+90 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\whatwg-url'
+90 silly reify ]
+91 silly reify moves {
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@mongodb-js\\saslprep': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@mongodb-js\\.saslprep-uOayPcAp',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@types\\webidl-conversions': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@types\\.webidl-conversions-CVB1Edks',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@types\\whatwg-url': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\@types\\.whatwg-url-y2PY0Mrf',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\bson': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.bson-qWH2hshZ',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\kareem': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.kareem-sS0TkBo4',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\memory-pager': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.memory-pager-pErvdjzb',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mongodb': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.mongodb-fB4LwH6s',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mongodb-connection-string-url': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.mongodb-connection-string-url-GPqWY4nb',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mongoose': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.mongoose-uaqmAa6N',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mpath': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.mpath-fJEW3bi4',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\mquery': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.mquery-uupMfRes',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\punycode': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.punycode-C7kYlOEJ',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\sift': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.sift-VOoVbnBP',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\sparse-bitfield': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.sparse-bitfield-vKxIZBwG',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\tr46': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.tr46-ogmcCAU9',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\webidl-conversions': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.webidl-conversions-lD2HwTE9',
+91 silly reify   'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\whatwg-url': 'C:\\Users\\LYDIA KEZA\\Documents\\Codex\\2026-05-18\\files-mentioned-by-the-user-3\\backend-project\\node_modules\\.whatwg-url-8b8dV51c'
+91 silly reify }
+92 silly audit bulk request {
+92 silly audit   accepts: [ '1.3.8' ],
+92 silly audit   anymatch: [ '3.1.3' ],
+92 silly audit   'array-flatten': [ '1.1.1' ],
+92 silly audit   'balanced-match': [ '4.0.4' ],
+92 silly audit   bcryptjs: [ '2.4.3' ],
+92 silly audit   'binary-extensions': [ '2.3.0' ],
+92 silly audit   'body-parser': [ '1.20.5' ],
+92 silly audit   'brace-expansion': [ '5.0.6' ],
+92 silly audit   braces: [ '3.0.3' ],
+92 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+92 silly audit   bytes: [ '3.1.2' ],
+92 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+92 silly audit   'call-bound': [ '1.0.4' ],
+92 silly audit   chokidar: [ '3.6.0' ],
+92 silly audit   'content-disposition': [ '0.5.4' ],
+92 silly audit   'content-type': [ '1.0.5' ],
+92 silly audit   cookie: [ '0.7.2' ],
+92 silly audit   'cookie-signature': [ '1.0.7' ],
+92 silly audit   cors: [ '2.8.6' ],
+92 silly audit   debug: [ '2.6.9', '4.4.3' ],
+92 silly audit   depd: [ '2.0.0' ],
+92 silly audit   destroy: [ '1.2.0' ],
+92 silly audit   dotenv: [ '16.6.1' ],
+92 silly audit   'dunder-proto': [ '1.0.1' ],
+92 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+92 silly audit   'ee-first': [ '1.1.1' ],
+92 silly audit   encodeurl: [ '2.0.0' ],
+92 silly audit   'es-define-property': [ '1.0.1' ],
+92 silly audit   'es-errors': [ '1.3.0' ],
+92 silly audit   'es-object-atoms': [ '1.1.1' ],
+92 silly audit   'escape-html': [ '1.0.3' ],
+92 silly audit   etag: [ '1.8.1' ],
+92 silly audit   express: [ '4.22.2' ],
+92 silly audit   'fill-range': [ '7.1.1' ],
+92 silly audit   finalhandler: [ '1.3.2' ],
+92 silly audit   forwarded: [ '0.2.0' ],
+92 silly audit   fresh: [ '0.5.2' ],
+92 silly audit   fsevents: [ '2.3.3' ],
+92 silly audit   'function-bind': [ '1.1.2' ],
+92 silly audit   'get-intrinsic': [ '1.3.0' ],
+92 silly audit   'get-proto': [ '1.0.1' ],
+92 silly audit   'glob-parent': [ '5.1.2' ],
+92 silly audit   gopd: [ '1.2.0' ],
+92 silly audit   'has-flag': [ '3.0.0' ],
+92 silly audit   'has-symbols': [ '1.1.0' ],
+92 silly audit   hasown: [ '2.0.3' ],
+92 silly audit   'http-errors': [ '2.0.1' ],
+92 silly audit   'iconv-lite': [ '0.4.24', '0.7.2' ],
+92 silly audit   'ignore-by-default': [ '1.0.1' ],
+92 silly audit   inherits: [ '2.0.4' ],
+92 silly audit   'ipaddr.js': [ '1.9.1' ],
+92 silly audit   'is-binary-path': [ '2.1.0' ],
+92 silly audit   'is-extglob': [ '2.1.1' ],
+92 silly audit   'is-glob': [ '4.0.3' ],
+92 silly audit   'is-number': [ '7.0.0' ],
+92 silly audit   jsonwebtoken: [ '9.0.3' ],
+92 silly audit   ms: [ '2.1.3', '2.0.0' ],
+92 silly audit   jwa: [ '2.0.1' ],
+92 silly audit   jws: [ '4.0.1' ],
+92 silly audit   'lodash.includes': [ '4.3.0' ],
+92 silly audit   'lodash.isboolean': [ '3.0.3' ],
+92 silly audit   'lodash.isinteger': [ '4.0.4' ],
+92 silly audit   'lodash.isnumber': [ '3.0.3' ],
+92 silly audit   'lodash.isplainobject': [ '4.0.6' ],
+92 silly audit   'lodash.isstring': [ '4.0.1' ],
+92 silly audit   'lodash.once': [ '4.1.1' ],
+92 silly audit   'math-intrinsics': [ '1.1.0' ],
+92 silly audit   'media-typer': [ '0.3.0' ],
+92 silly audit   'merge-descriptors': [ '1.0.3' ],
+92 silly audit   methods: [ '1.1.2' ],
+92 silly audit   mime: [ '1.6.0' ],
+92 silly audit   'mime-db': [ '1.52.0' ],
+92 silly audit   'mime-types': [ '2.1.35' ],
+92 silly audit   minimatch: [ '10.2.5' ],
+92 silly audit   negotiator: [ '0.6.3' ],
+92 silly audit   nodemon: [ '3.1.14' ],
+92 silly audit   'normalize-path': [ '3.0.0' ],
+92 silly audit   'object-assign': [ '4.1.1' ],
+92 silly audit   'object-inspect': [ '1.13.4' ],
+92 silly audit   'on-finished': [ '2.4.1' ],
+92 silly audit   parseurl: [ '1.3.3' ],
+92 silly audit   'path-to-regexp': [ '0.1.13' ],
+92 silly audit   picomatch: [ '2.3.2' ],
+92 silly audit   'proxy-addr': [ '2.0.7' ],
+92 silly audit   'pstree.remy': [ '1.1.8' ],
+92 silly audit   qs: [ '6.15.2' ],
+92 silly audit   'range-parser': [ '1.2.1' ],
+92 silly audit   'raw-body': [ '2.5.3' ],
+92 silly audit   readdirp: [ '3.6.0' ],
+92 silly audit   'safe-buffer': [ '5.2.1' ],
+92 silly audit   'safer-buffer': [ '2.1.2' ],
+92 silly audit   semver: [ '7.8.0' ],
+92 silly audit   send: [ '0.19.2' ],
+92 silly audit   'serve-static': [ '1.16.3' ],
+92 silly audit   setprototypeof: [ '1.2.0' ],
+92 silly audit   'side-channel': [ '1.1.0' ],
+92 silly audit   'side-channel-list': [ '1.0.1' ],
+92 silly audit   'side-channel-map': [ '1.0.1' ],
+92 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+92 silly audit   'simple-update-notifier': [ '2.0.0' ],
+92 silly audit   statuses: [ '2.0.2' ],
+92 silly audit   'supports-color': [ '5.5.0' ],
+92 silly audit   'to-regex-range': [ '5.0.1' ],
+92 silly audit   toidentifier: [ '1.0.1' ],
+92 silly audit   touch: [ '3.1.1' ],
+92 silly audit   'type-is': [ '1.6.18' ],
+92 silly audit   undefsafe: [ '2.0.5' ],
+92 silly audit   unpipe: [ '1.0.0' ],
+92 silly audit   'utils-merge': [ '1.0.1' ],
+92 silly audit   vary: [ '1.1.2' ],
+92 silly audit   mysql2: [ '3.22.3' ],
+92 silly audit   '@types/node': [ '25.8.0' ],
+92 silly audit   'undici-types': [ '7.24.6' ],
+92 silly audit   'aws-ssl-profiles': [ '1.1.2' ],
+92 silly audit   denque: [ '2.1.0' ],
+92 silly audit   'generate-function': [ '2.3.1' ],
+92 silly audit   long: [ '5.3.2' ],
+92 silly audit   'lru.min': [ '1.1.4' ],
+92 silly audit   'named-placeholders': [ '1.1.6' ],
+92 silly audit   'sql-escaper': [ '1.3.3' ],
+92 silly audit   'is-property': [ '1.0.2' ]
+92 silly audit }
+93 http cache is-property@https://registry.npmjs.org/is-property/-/is-property-1.0.2.tgz 0ms (cache hit)
+94 http cache sql-escaper@https://registry.npmjs.org/sql-escaper/-/sql-escaper-1.3.3.tgz 0ms (cache hit)
+95 http cache lru.min@https://registry.npmjs.org/lru.min/-/lru.min-1.1.4.tgz 0ms (cache hit)
+96 http cache named-placeholders@https://registry.npmjs.org/named-placeholders/-/named-placeholders-1.1.6.tgz 0ms (cache hit)
+97 http cache long@https://registry.npmjs.org/long/-/long-5.3.2.tgz 0ms (cache hit)
+98 http cache generate-function@https://registry.npmjs.org/generate-function/-/generate-function-2.3.1.tgz 0ms (cache hit)
+99 http cache denque@https://registry.npmjs.org/denque/-/denque-2.1.0.tgz 1ms (cache hit)
+100 http cache aws-ssl-profiles@https://registry.npmjs.org/aws-ssl-profiles/-/aws-ssl-profiles-1.1.2.tgz 0ms (cache hit)
+101 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-25.8.0.tgz 0ms (cache hit)
+102 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz 0ms (cache hit)
+103 silly tarball no local data for is-property@https://registry.npmjs.org/is-property/-/is-property-1.0.2.tgz. Extracting by manifest.
+104 http cache mysql2@https://registry.npmjs.org/mysql2/-/mysql2-3.22.3.tgz 0ms (cache hit)
+105 silly tarball no local data for sql-escaper@https://registry.npmjs.org/sql-escaper/-/sql-escaper-1.3.3.tgz. Extracting by manifest.
+106 silly tarball no local data for lru.min@https://registry.npmjs.org/lru.min/-/lru.min-1.1.4.tgz. Extracting by manifest.
+107 silly tarball no local data for named-placeholders@https://registry.npmjs.org/named-placeholders/-/named-placeholders-1.1.6.tgz. Extracting by manifest.
+108 silly tarball no local data for long@https://registry.npmjs.org/long/-/long-5.3.2.tgz. Extracting by manifest.
+109 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 0ms (cache hit)
+110 silly tarball no local data for generate-function@https://registry.npmjs.org/generate-function/-/generate-function-2.3.1.tgz. Extracting by manifest.
+111 silly tarball no local data for denque@https://registry.npmjs.org/denque/-/denque-2.1.0.tgz. Extracting by manifest.
+112 silly tarball no local data for aws-ssl-profiles@https://registry.npmjs.org/aws-ssl-profiles/-/aws-ssl-profiles-1.1.2.tgz. Extracting by manifest.
+113 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.8.0.tgz. Extracting by manifest.
+114 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz. Extracting by manifest.
+115 silly tarball no local data for mysql2@https://registry.npmjs.org/mysql2/-/mysql2-3.22.3.tgz. Extracting by manifest.
+116 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz. Extracting by manifest.
+117 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 591ms
+118 silly audit report {}
+119 http fetch GET 200 https://registry.npmjs.org/is-property/-/is-property-1.0.2.tgz 597ms (cache miss)
+120 http fetch GET 200 https://registry.npmjs.org/sql-escaper/-/sql-escaper-1.3.3.tgz 618ms (cache miss)
+121 http fetch GET 200 https://registry.npmjs.org/generate-function/-/generate-function-2.3.1.tgz 1563ms (cache miss)
+122 http fetch GET 200 https://registry.npmjs.org/named-placeholders/-/named-placeholders-1.1.6.tgz 1943ms (cache miss)
+123 http fetch GET 200 https://registry.npmjs.org/lru.min/-/lru.min-1.1.4.tgz 1984ms (cache miss)
+124 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.24.6.tgz 1994ms (cache miss)
+125 http fetch GET 200 https://registry.npmjs.org/denque/-/denque-2.1.0.tgz 2168ms (cache miss)
+126 http fetch GET 200 https://registry.npmjs.org/long/-/long-5.3.2.tgz 2197ms (cache miss)
+127 http fetch GET 200 https://registry.npmjs.org/aws-ssl-profiles/-/aws-ssl-profiles-1.1.2.tgz 2928ms (cache miss)
+128 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.7.2.tgz 3410ms (cache miss)
+129 http fetch GET 200 https://registry.npmjs.org/mysql2/-/mysql2-3.22.3.tgz 3569ms (cache miss)
+130 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.8.0.tgz 4463ms (cache miss)
+131 silly ADD node_modules/is-property
+132 silly ADD node_modules/sql-escaper
+133 silly ADD node_modules/named-placeholders
+134 silly ADD node_modules/lru.min
+135 silly ADD node_modules/long
+136 silly ADD node_modules/generate-function
+137 silly ADD node_modules/denque
+138 silly ADD node_modules/aws-ssl-profiles
+139 silly ADD node_modules/undici-types
+140 silly ADD node_modules/@types/node
+141 silly ADD node_modules/mysql2
+142 silly ADD node_modules/mysql2/node_modules/iconv-lite
+143 silly REMOVE node_modules/whatwg-url
+144 silly REMOVE node_modules/webidl-conversions
+145 silly REMOVE node_modules/tr46
+146 silly REMOVE node_modules/sparse-bitfield
+147 silly REMOVE node_modules/sift
+148 silly REMOVE node_modules/punycode
+149 silly REMOVE node_modules/mquery
+150 silly REMOVE node_modules/mquery/node_modules/ms
+151 silly REMOVE node_modules/mquery/node_modules/debug
+152 silly REMOVE node_modules/mpath
+153 silly REMOVE node_modules/mongoose
+154 silly REMOVE node_modules/mongoose/node_modules/ms
+155 silly REMOVE node_modules/mongodb-connection-string-url
+156 silly REMOVE node_modules/mongodb
+157 silly REMOVE node_modules/memory-pager
+158 silly REMOVE node_modules/kareem
+159 silly REMOVE node_modules/bson
+160 silly REMOVE node_modules/@types/whatwg-url
+161 silly REMOVE node_modules/@types/webidl-conversions
+162 silly REMOVE node_modules/@mongodb-js/saslprep
+163 verbose cwd C:\Users\LYDIA KEZA\Documents\Codex\2026-05-18\files-mentioned-by-the-user-3\backend-project
+164 verbose os Windows_NT 10.0.26200
+165 verbose node v24.15.0
+166 verbose npm  v11.12.1
+167 verbose exit 0
+168 info ok
